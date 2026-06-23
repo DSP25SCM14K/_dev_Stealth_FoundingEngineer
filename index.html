@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar - product-minded founding engineer building AI systems, fintech products, backend platforms, and data-heavy applications from zero to production."
+    />
+    <title>Dev Kumar | Founding Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="build-field" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Dev Kumar home">
+        <span class="brand-mark">DK</span>
+        <span class="brand-copy"><strong>Dev Kumar</strong><small>Engineer / Builder / Operator</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#loop">Build loop</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+      </nav>
+      <a class="top-action" href="mailto:devkumar.dklv@gmail.com">Let's build</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="assets/zero-to-one-system.png"
+          alt="A product blueprint evolving through interfaces, AI workflows, data systems, infrastructure, customer feedback, and production telemetry"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Zero to one | AI | Backend | Fintech</p>
+          <h1 id="hero-title">Dev Kumar</h1>
+          <p class="hero-role">I turn unfinished ideas into systems people can use.</p>
+          <p class="hero-copy">
+            Eight years across AI, backend, data, and product engineering. I move from customer problem
+            to prototype, architecture, deployment, and the operating loop that tells us what to build next.
+          </p>
+          <div class="build-log" aria-live="polite">
+            <span class="log-prefix">build:</span>
+            <strong id="dynamic-line">shape the smallest useful product</strong>
+            <span class="cursor" aria-hidden="true"></span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">See shipped work</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button secondary" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          </div>
+        </div>
+        <div class="hero-status" aria-label="Build principles">
+          <span><i></i> Talk to users</span>
+          <span><i></i> Ship the thin slice</span>
+          <span><i></i> Measure reality</span>
+          <span><i></i> Own production</span>
+        </div>
+      </section>
+
+      <section class="signal-band section-shell" aria-label="Engineering outcomes">
+        <p class="band-label">Operating record / measurable outcomes</p>
+        <article class="signal reveal"><strong data-count="8" data-suffix="+">0</strong><span>years building end to end</span></article>
+        <article class="signal reveal"><strong data-count="35" data-suffix="%">0</strong><span>AI accuracy improvement</span></article>
+        <article class="signal reveal"><strong data-count="1000" data-suffix="+">0</strong><span>daily production users</span></article>
+        <article class="signal reveal"><strong data-count="99.99" data-suffix="%">0</strong><span>uptime at enterprise scale</span></article>
+      </section>
+
+      <section class="section-shell point-of-view" aria-labelledby="point-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How I work</p>
+          <h2 id="point-title">Wide ownership. Tight feedback. No spectator mode.</h2>
+          <p>
+            Early products rarely fail because one layer was impossible. They fail in the handoffs between
+            customer insight, product judgment, AI behavior, backend contracts, data quality, and operations.
+            I like owning those handoffs until they become one coherent system.
+          </p>
+        </div>
+        <div class="ownership-grid">
+          <article class="ownership reveal"><span>01</span><h3>Start with the constraint</h3><p>Find the expensive uncertainty, test it with the smallest truthful build, and let evidence narrow the roadmap.</p></article>
+          <article class="ownership reveal"><span>02</span><h3>Build across the stack</h3><p>Move where the bottleneck is: interface, agent workflow, API, schema, queue, infrastructure, or release pipeline.</p></article>
+          <article class="ownership reveal"><span>03</span><h3>Operate the decision</h3><p>Telemetry, evaluation, support signals, and incidents are product inputs, not chores that begin after launch.</p></article>
+        </div>
+      </section>
+
+      <section class="loop-section" id="loop" aria-labelledby="loop-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">The build loop</p>
+            <h2 id="loop-title">From signal to shipped system and back again.</h2>
+            <p>
+              The loop is deliberately short. Each release should answer a real question, create useful behavior,
+              and leave behind better architecture and better evidence than the version before it.
+            </p>
+          </div>
+
+          <div class="loop-diagram reveal" aria-label="Zero-to-one product engineering loop">
+            <svg class="loop-lines" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+              <path class="loop-path main-path" d="M150 300 C150 125 360 95 500 195 C600 265 600 335 700 405 C840 505 1050 475 1050 300 C1050 125 840 95 700 195 C600 265 600 335 500 405 C360 505 150 475 150 300" />
+              <path class="loop-path pulse-path" d="M150 300 C150 125 360 95 500 195 C600 265 600 335 700 405 C840 505 1050 475 1050 300" />
+            </svg>
+            <div class="loop-core">
+              <small>One owner</small>
+              <strong>Product<br />System</strong>
+              <span>judgment + execution</span>
+            </div>
+            <article class="loop-node node-signal"><small>01 / Discover</small><h3>Customer Signal</h3><p>Pain, workflow, urgency, value</p></article>
+            <article class="loop-node node-prototype"><small>02 / Frame</small><h3>Thin Prototype</h3><p>Smallest useful behavior</p></article>
+            <article class="loop-node node-ai"><small>03 / Differentiate</small><h3>AI Workflow</h3><p>RAG, tools, agents, evaluation</p></article>
+            <article class="loop-node node-platform"><small>04 / Support</small><h3>Product Platform</h3><p>APIs, data, queues, contracts</p></article>
+            <article class="loop-node node-ship"><small>05 / Release</small><h3>Ship &amp; Observe</h3><p>CI/CD, telemetry, incidents</p></article>
+            <article class="loop-node node-learn"><small>06 / Decide</small><h3>Learn &amp; Refocus</h3><p>Usage, quality, cost, feedback</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell craft" aria-labelledby="craft-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why I keep building</p>
+          <h2 id="craft-title">The blank page is not empty. It is full of choices.</h2>
+        </div>
+        <div class="craft-list">
+          <article class="craft-item reveal"><span>Make</span><h3>I like making ambiguity concrete.</h3><p>A conversation becomes a workflow. A workflow becomes an interface. The interface reveals the real system underneath.</p></article>
+          <article class="craft-item reveal"><span>Learn</span><h3>I want the product to disagree with me.</h3><p>Real usage is more interesting than elegant assumptions. The best iteration begins when the evidence changes the plan.</p></article>
+          <article class="craft-item reveal"><span>Steward</span><h3>I care what happens at 2 a.m.</h3><p>Reliability, cost, reversibility, and clear diagnostics are part of the experience, even when users never see them.</p></article>
+        </div>
+      </section>
+
+      <section class="experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-shell">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2 id="experience-title">Ownership from first commit through production reality.</h2>
+            <p>Every professional-experience bullet from the supplied resume appears below.</p>
+          </div>
+          <div class="experience-list">
+            <article class="role reveal">
+              <div class="role-meta"><span>Mar 2025 - Present</span><h3>Sprouts AI</h3><p>Software Engineer (AI / Backend)<br />Chicago, IL</p></div>
+              <ul>
+                <li>Built and shipped production AI features end to end in Python and TypeScript while fully remote, integrating RAG, MCP tool generation from OpenAPI specs, and LangGraph / LangChain agent orchestration into LLM workflows for 1K+ daily users at sub-second latency.</li>
+                <li>Designed RAG and agentic pipelines (embedding retrieval, vector search, cross-encoder reranking, citation-aware Q&amp;A) over financial and tax documents, boosting answer accuracy 35% in production.</li>
+                <li>Accelerated delivery using AI coding tools (Claude Code, Cursor, Copilot, Codex) for rapid prototyping and code generation, taking features from prototype to production on startup-style timelines.</li>
+                <li>Owned backend services, APIs, and data pipelines on PostgreSQL and AWS (Lambda, SQS, S3) with CI/CD, monitoring, and incident response, wearing multiple hats across backend, data, and infrastructure.</li>
+              </ul>
+            </article>
+            <article class="role reveal">
+              <div class="role-meta"><span>Aug 2023 - Mar 2025</span><h3>Resilience Inc</h3><p>Software Engineer (Full-Stack / Backend)<br />Chicago, IL</p></div>
+              <ul>
+                <li>Architected backend services and REST APIs in Python and Java supporting ML-driven, data-heavy applications, cutting page-load time 30% across 10K+ users while shipping fully remote.</li>
+                <li>Built data pipelines and APIs feeding analytics and model evaluation, enabling data-driven product decisions and downstream AI and LLM use cases.</li>
+                <li>Shipped full-stack features (React Native plus backend) via Agile CI/CD with GitHub Actions and containerized deployment, boosting engagement 40% with frequent production releases.</li>
+                <li>Wore multiple hats across frontend, backend, and data, owning features from design through deployment, monitoring, and incident response.</li>
+              </ul>
+            </article>
+            <article class="role reveal">
+              <div class="role-meta"><span>Apr 2018 - Aug 2023</span><h3>Tata Steel</h3><p>Software Engineer (Backend &amp; Data Platform)</p></div>
+              <ul>
+                <li>Architected cloud-native Java and Python microservices and event-driven data pipelines on AWS, achieving 40% API-response improvement and 99.99% uptime in production at enterprise scale.</li>
+                <li>Built end-to-end data pipelines (ingestion, transformation, validation) feeding enterprise analytics and downstream ML use cases, cutting manual processing time 60% across data-heavy workflows.</li>
+                <li>Designed relational schemas, query optimization, and migrations on PostgreSQL for high-throughput, data-heavy services, ensuring data integrity across distributed systems.</li>
+                <li>Led a cross-functional engineering team through the full SDLC (requirements, implementation, testing, deployment monitoring, incident triage) with an ownership, build-from-scratch mindset.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Shipped and explored</p>
+          <h2 id="projects-title">Evidence across product, intelligence, data, and systems.</h2>
+          <p>Every project includes source code; published products also include their live demo.</p>
+        </div>
+        <div class="project-filters reveal" role="group" aria-label="Project filters">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="ai">AI</button>
+          <button class="filter" type="button" data-filter="fintech">Fintech</button>
+          <button class="filter" type="button" data-filter="systems">Systems</button>
+          <button class="filter" type="button" data-filter="product">Product</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured reveal" data-category="ai fintech product"><span class="project-type">AI fintech platform</span><h3>TradeSentinel</h3><p>LLM-powered market analysis and serverless inference APIs in a deployed financial product.</p><div class="tags"><span>OpenAI</span><span>Serverless</span><span>Full stack</span></div><div class="project-links"><a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card featured reveal" data-category="ai product"><span class="project-type">Agentic commerce</span><h3>AskMyStore</h3><p>Production RAG with LangGraph orchestration, vector retrieval, and serverless AWS delivery.</p><div class="tags"><span>LangGraph</span><span>RAG</span><span>AWS</span></div><div class="project-links"><a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai"><span class="project-type">Agent runtime</span><h3>AgentFlow</h3><p>Multi-agent orchestration, tool calling, and structured multi-step execution.</p><div class="tags"><span>Agents</span><span>Python</span><span>Tools</span></div><div class="project-links"><a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai"><span class="project-type">Search assistant</span><h3>LangChain Chat With Search</h3><p>Conversational reasoning grounded by external search and retrieval.</p><div class="tags"><span>LangChain</span><span>Search</span><span>LLM</span></div><div class="project-links"><a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai systems"><span class="project-type">Tool protocol</span><h3>MCP</h3><p>Model Context Protocol servers and composable interfaces for AI tools.</p><div class="tags"><span>MCP</span><span>Protocol</span><span>AI</span></div><div class="project-links"><a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="fintech systems"><span class="project-type">Streaming market data</span><h3>Real-Time Stock Pipeline</h3><p>Real-time ingestion, transformation, and analytics over market events.</p><div class="tags"><span>Streaming</span><span>Analytics</span><span>Cloud</span></div><div class="project-links"><a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="fintech systems"><span class="project-type">Low latency</span><h3>CME MDP 3.0 Feed Handler</h3><p>C++ multicast market-data handling focused on protocol parsing and deterministic throughput.</p><div class="tags"><span>C++</span><span>UDP</span><span>Finance</span></div><div class="project-links"><a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems"><span class="project-type">Kernel</span><h3>Character Device Driver</h3><p>A Linux character driver exploring kernel interfaces and device I/O.</p><div class="tags"><span>C</span><span>Linux</span><span>Kernel</span></div><div class="project-links"><a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems"><span class="project-type">Operating system</span><h3>EXPOS</h3><p>An experimental OS spanning processes, memory, files, interrupts, and system calls.</p><div class="tags"><span>OS</span><span>Systems</span><span>Architecture</span></div><div class="project-links"><a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems"><span class="project-type">Processor design</span><h3>16-Bit RISC Processor</h3><p>A compact processor project covering instruction design and digital organization.</p><div class="tags"><span>RISC</span><span>Hardware</span><span>Logic</span></div><div class="project-links"><a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="systems product"><span class="project-type">Cloud native</span><h3>Voting App</h3><p>A distributed containerized application deployed with Kubernetes workloads and services.</p><div class="tags"><span>Kubernetes</span><span>Docker</span><span>Services</span></div><div class="project-links"><a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="product"><span class="project-type">Web product</span><h3>STRANGERS</h3><p>A deployed React application with responsive interaction and end-to-end delivery.</p><div class="tags"><span>React</span><span>Web</span><span>Vercel</span></div><div class="project-links"><a href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Live demo</a><a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="ai product"><span class="project-type">Hiring product</span><h3>HireLoop</h3><p>A modern recruiting workflow and intelligent candidate experience.</p><div class="tags"><span>Full stack</span><span>Hiring</span><span>AI</span></div><div class="project-links"><a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="product"><span class="project-type">iOS audio</span><h3>Pitch Perfect</h3><p>An iOS application for recording, playback, and voice transformation.</p><div class="tags"><span>iOS</span><span>Swift</span><span>Audio</span></div><div class="project-links"><a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a></div></article>
+          <article class="project-card reveal" data-category="product"><span class="project-type">Android game</span><h3>Tic Tac Toe</h3><p>A compact mobile game built around clear state and interaction feedback.</p><div class="tags"><span>Android</span><span>Game</span><span>Mobile</span></div><div class="project-links"><a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source code</a></div></article>
+        </div>
+      </section>
+
+      <section class="research-section" id="research" aria-labelledby="research-title">
+        <div class="section-shell research-layout">
+          <article class="research-feature reveal">
+            <p class="eyebrow">IEEE publication</p>
+            <h2 id="research-title">Recommendation systems, tested comparatively.</h2>
+            <p>A study of recommendation approaches, feature engineering, and the evaluation decisions behind useful personalization.</p>
+            <div class="research-links">
+              <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Read paper</a>
+              <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </article>
+          <aside class="stack-panel reveal" aria-label="Technical toolkit">
+            <p class="eyebrow">Working set</p>
+            <div class="stack-cloud">
+              <span>Python</span><span>TypeScript</span><span>Java</span><span>Go</span><span>React Native</span><span>FastAPI</span><span>Spring Boot</span><span>Node.js</span><span>LangGraph</span><span>LangChain</span><span>RAG</span><span>MCP</span><span>OpenAI</span><span>Anthropic</span><span>AWS Bedrock</span><span>PostgreSQL</span><span>pgvector</span><span>Kafka</span><span>SQS</span><span>Redis</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>GitHub Actions</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-inner reveal">
+          <p class="eyebrow">A useful next chapter</p>
+          <h2 id="contact-title">Bring the hard problem and the blank page.</h2>
+          <p>I bring product curiosity, broad technical range, and the calm ownership required to carry an idea all the way into production.</p>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+            <a class="button secondary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">Explore GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
