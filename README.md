@@ -14,8 +14,9 @@ Because the company is confidential, the portfolio avoids inventing company-spec
 1. **Own the complete product loop:** Start from a user problem, build the smallest useful version, ship, observe, and use evidence to choose the next constraint.
 2. **Work across boundaries:** Early engineers move between product judgment, interfaces, AI workflows, APIs, schemas, infrastructure, and operations.
 3. **Prefer simple, composable AI systems:** Use the least complex workflow that succeeds, add autonomy deliberately, and keep tool boundaries observable.
-4. **Use AI coding tools with engineering judgment:** Accelerate exploration and implementation while preserving review, testing, security, and maintainability.
-5. **Operate what ships:** Reliability, cost, evaluation, incident response, and customer feedback are part of product development.
+4. **Design trust into the product:** In financial and regulated workflows, access control, validation, approval paths, traceability, secure APIs, and reviewable decisions are part of the product architecture.
+5. **Use AI coding tools with engineering judgment:** Accelerate exploration and implementation while preserving review, testing, security, and maintainability.
+6. **Operate what ships:** Reliability, cost, evaluation, incident response, and customer feedback are part of product development.
 
 Primary references:
 
@@ -25,13 +26,15 @@ Primary references:
 - [OpenAI Codex](https://openai.com/codex/)
 - [Model Context Protocol architecture](https://modelcontextprotocol.io/docs/learn/architecture)
 - [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [OWASP API Security Top 10](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
 
 ## Portfolio Highlights
 
 - Generated zero-to-one product-system hero artwork
 - Animated build log, canvas network, hero parallax, metric counters, and workflow paths
 - Responsive product build-loop diagram
-- All 12 professional experience bullets from the supplied resume
+- All 11 professional experience bullets from the supplied resume
 - 15 projects with source links and available live demos
 - Filterable AI, fintech, systems, and product gallery
 - IEEE publication, source notebook, and certificate
